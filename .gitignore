@@ -16,3 +16,16 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Passport Fill MVP
+apps/api/node_modules
+apps/api/dist
+apps/api/storage/uploads/*
+apps/api/storage/pdfs/*
+!apps/api/storage/uploads/.gitkeep
+!apps/api/storage/pdfs/.gitkeep
+apps/api/.env
+apps/mobile/node_modules
+apps/mobile/.expo
+apps/mobile/dist
+*.pdf
