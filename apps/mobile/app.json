@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Passport Fill",
+    "slug": "passport-fill",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Нужна камера, чтобы сфотографировать паспорт",
+        "NSPhotoLibraryUsageDescription": "Нужен доступ к фото паспорта"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F3F0E8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": ["CAMERA", "READ_MEDIA_IMAGES"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sharing",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Нужен доступ к фото паспорта",
+          "cameraPermission": "Нужна камера, чтобы сфотографировать паспорт"
+        }
+      ]
+    ]
+  }
+}
